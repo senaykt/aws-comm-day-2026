@@ -217,7 +217,7 @@ Resources:
   SecurityResponseStateMachine:
     Type: AWS::StepFunctions::StateMachine
     Properties:
-      StateMachineName: slide-9-10-security-response-flow
+      StateMachineName: slide-security-response-flow
       RoleArn: !GetAtt StepFunctionsExecutionRole.Arn
       DefinitionString:
         Fn::Sub:
