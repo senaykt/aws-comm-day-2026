@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: "AWS Community Day Demo - Slides 9-10 Security Response Flow"
+Description: "AWS Community Day Demo"
 
 Parameters:
   NotificationEmail:
